@@ -1,4 +1,6 @@
-# @c3-oss/doppel-server - Daemon and API server for Doppel
+# `@c3-oss/doppel-server`
+
+> Daemon and API server for Doppel
 
 `@c3-oss/doppel-server` publishes the `doppel-server` binary and server library.
 It runs the Doppel daemon, exposes HTTP/tRPC and WebSocket surfaces, serves the

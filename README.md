@@ -1,4 +1,9 @@
-# doppel - Persistent terminals for scripts, agents, and scheduled work
+[![Release][release-shield]][release-url]
+[![GitHub tag][tag-shield]][tag-url]
+
+# `doppel`
+
+> persistent terminals for scripts, agents and scheduled work
 
 Doppel keeps terminal sessions alive behind a small daemon, then gives you a CLI,
 HTTP/tRPC API, WebSocket terminal stream, browser terminal view, and embeddable
@@ -8,7 +13,11 @@ Use it when a workflow needs more than `exec`: dev servers that should stay up,
 agent-owned shell sessions, commands that should be sent into an existing
 terminal, or cron-like jobs that should run in a durable local automation layer.
 
-CLI | daemon | web UI | embeddable engine | schedules | JSON output
+[release-shield]: https://img.shields.io/github/actions/workflow/status/c3-oss/doppel/release.yml?label=release&logo=github&style=flat-square
+[release-url]: https://github.com/c3-oss/doppel/actions/workflows/release.yml
+[tag-shield]: https://img.shields.io/github/tag/c3-oss/doppel.svg?logo=git&logoColor=FFF&style=flat-square
+[tag-url]: https://github.com/c3-oss/doppel/tags
+
 
 ## Install
 
@@ -41,6 +50,7 @@ npm install @c3-oss/doppel-core
 ```
 
 Requires Node.js 22+.
+
 
 ## Quickstart
 
@@ -90,6 +100,7 @@ doppel schedule list --json
 doppel-server status --json
 ```
 
+
 ## Features
 
 - Persistent named terminal sessions managed by a local daemon.
@@ -103,6 +114,7 @@ doppel-server status --json
   sessions.
 - Human-readable tables by default, JSON output for automation.
 - Embeddable core engine through `@c3-oss/doppel-core`.
+
 
 ## CLI
 
@@ -136,6 +148,7 @@ doppel health --url http://localhost:3000
 Pass `--json` on supported commands when another program should consume the
 output.
 
+
 ## Server
 
 `doppel-server start` runs the daemon HTTP/tRPC server on port `3000` by default.
@@ -168,6 +181,7 @@ doppel-server stop
 Server request logs are pretty-printed by default. Use `--json-logs` for raw
 newline-delimited JSON logs, or `--no-logger` to disable request logging.
 
+
 ## Web UI
 
 `doppel session view [name]` ensures the session and prints the minimal
@@ -194,6 +208,7 @@ doppel-server start \
   --web-ui-server-url http://localhost:3000
 ```
 
+
 ## Embedding
 
 Use `@c3-oss/doppel-core` when you want the engine without the daemon binary:
@@ -218,12 +233,14 @@ Use `@c3-oss/doppel-server` when you want the Fastify/tRPC adapter:
 import { startServer, type AppRouter } from '@c3-oss/doppel-server';
 ```
 
+
 ## Packages
 
 - `@c3-oss/doppel` publishes the `doppel` CLI.
 - `@c3-oss/doppel-server` publishes the `doppel-server` daemon and server
   library.
 - `@c3-oss/doppel-core` publishes the transport-agnostic engine.
+
 
 ## Monorepo
 
@@ -264,6 +281,7 @@ pnpm --filter @c3-oss/doppel health --url http://localhost:3000
 pnpm --filter @c3-oss/doppel-web dev
 ```
 
+
 ## Release
 
 The root package is private. Publishable packages are:
@@ -280,11 +298,13 @@ pnpm version-packages
 pnpm release
 ```
 
+
 ## About
 
 Doppel is a small control plane for terminals: keep sessions alive, send them
 work, observe their output, and schedule commands without rebuilding that layer
 in every tool.
+
 
 ## License
 
@@ -296,6 +316,6 @@ you like with this project! [`^C ^V`][kopimi]
 [![License][cc-shield]][cc-url]
 
 [me]: https://github.com/upsetbit
-[cc-shield]: https://forthebadge.com/images/badges/cc-0.svg
-[cc-url]: http://creativecommons.org/publicdomain/zero/1.0
+[cc-shield]: .github/assets/cc-0.svg
+[cc-url]: https://creativecommons.org/publicdomain/zero/1.0/
 [kopimi]: https://kopimi.com
