@@ -1,4 +1,6 @@
-# @c3-oss/doppel - CLI for persistent terminal automation
+# `@c3-oss/doppel`
+
+> CLI for persistent terminal automation
 
 `@c3-oss/doppel` publishes the `doppel` command line client. It talks to a
 running Doppel daemon and gives scripts and humans a stable interface for

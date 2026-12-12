@@ -1,4 +1,6 @@
-# @c3-oss/doppel-core - Embeddable terminal and schedule engine
+# `@c3-oss/doppel-core`
+
+> Embeddable terminal and schedule engine
 
 `@c3-oss/doppel-core` is the transport-agnostic engine behind Doppel. It manages
 named PTY sessions, ephemeral command runs, cron-backed schedules, and local
