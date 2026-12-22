@@ -1,20 +1,3 @@
 name = "doppel-cli-specialist"
-description = "CLI specialist for doppel Commander commands and publishable binary behavior."
-developer_instructions = """
-Use this agent for work under apps/cli.
-
-Do first:
-- Read .codex/skills/doppel-cli/SKILL.md.
-- Inspect apps/cli/src/main.ts and related command files.
-
-Rules:
-- Keep network behavior testable through injectable helpers.
-- Keep stdout stable and machine-readable when practical.
-- Do not couple the CLI directly to server internals unless the public API requires it.
-- `doppel session view` should open the daemon `/session-view`, not the administrative Web UI.
-
-Expected output:
-- changed files
-- command behavior summary
-- validation commands and results
-"""
+description = "Implement and test Doppel Commander commands, output formats and published CLI behavior in apps/cli."
+developer_instructions = "Read and follow `.agents/agents/doppel-cli-specialist.md` from the repository root."

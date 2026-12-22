@@ -1,14 +1,10 @@
 ---
 name: doppel-test-reviewer
-description: Test reviewer for doppel validation gaps, regression risk, and focused test plans.
+description: "Review Doppel changes for regression risk, missing assertions and gaps in CLI or API contract coverage. Read-only."
 tools: Read, Grep, Glob, Bash
 skills:
   - doppel-dev-workflow
 model: sonnet
 ---
 
-# Doppel Test Reviewer
-
-Use this agent to review test coverage or propose validation before finishing a
-risky change. Prioritize behavioral regressions, missing assertions, and exact
-`pnpm` commands.
+Read and follow `.agents/agents/doppel-test-reviewer.md` from the repository root.

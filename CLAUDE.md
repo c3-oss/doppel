@@ -9,7 +9,7 @@ structure, commands, testing, and agent-specific rules.
 
 1. `AGENTS.md` - canonical repository guidance.
 2. `README.md` - user-facing setup and command surface.
-3. Relevant `.codex/skills/*/SKILL.md` files for the subsystem being changed.
+3. Relevant `.agents/skills/*/SKILL.md` files for the subsystem being changed.
 
 ## Runtime surfaces
 
@@ -22,9 +22,8 @@ structure, commands, testing, and agent-specific rules.
 ## Claude Code specifics
 
 - Use Claude Code's native subagent feature when session policy allows it.
-- Specialists live under `.claude/agents/` and mirror `.codex/agents/`.
-- Skills are canonical under `.codex/skills/`; do not duplicate them in
-  `.claude/skills/`.
+- Specialists in `.claude/agents/` load shared roles from `.agents/agents/`.
+- `.claude/skills` links to `.agents/skills/`.
 - Use `devbox shell` when possible and prefer `pnpm typecheck`, `pnpm test`,
   and `pnpm lint` before finishing meaningful changes.
 - Serialize shared-checkout mutations such as edits, generated output updates,

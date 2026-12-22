@@ -16,8 +16,9 @@ hygiene.
   top of the engine.
 - `apps/web` contains the Vite React client.
 - `apps/cli` contains the Commander CLI.
-- `.codex/skills` is the canonical skill directory.
-- `.codex/agents` and `.claude/agents` contain local specialists.
+- `.agents/skills` contains shared skills, linked from `.claude/skills`.
+- `.codex/agents` and `.claude/agents` load roles from `.agents/agents`.
+- `.agents/prompts` contains CLI, server and web task prompts.
 - The daemon/tRPC server defaults to port `3000`; its `/session-view` route is
   the terminal-only browser view used by `doppel session view`.
 - The administrative Web UI is `apps/web` and is served separately with

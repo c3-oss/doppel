@@ -60,7 +60,7 @@ Use commitlint scopes: `workspace`, `server`, `web`, `cli`, `core`, `agents`,
 `docs`, `test`, `deps`, `release`, and `infra`. Keep commits focused and
 include test results in PR descriptions.
 
-When asked to commit, use `.codex/skills/doppel-commits/SKILL.md`. Never make
+When asked to commit, use `.agents/skills/doppel-commits/SKILL.md`. Never make
 exactly one commit for a commit request; split changes into multiple
 Conventional Commits by context, subsystem, or change type, with detailed
 message bodies.
@@ -68,6 +68,10 @@ message bodies.
 ## Agent-Specific Instructions
 
 Do not edit `dist/`, `coverage/`, `node_modules/`, `.devbox/`, or `.turbo/` by
-hand. `.codex/skills` is the canonical skill home. `.claude/agents` mirrors
-specialists for Claude Code, but skills should not be duplicated under
-`.claude/skills`.
+hand.
+
+- Edit specialist guidance in `.agents/agents/`. Native definitions under
+  `.codex/agents/` and `.claude/agents/` load the matching shared role.
+- Codex discovers `.agents/skills/` directly. Claude Code uses the
+  `.claude/skills` symlink to the same directory.
+- Reusable CLI, server and web prompts live in `.agents/prompts/`.
